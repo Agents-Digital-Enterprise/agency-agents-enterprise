@@ -1,0 +1,34 @@
+Copyright (c) 2026 Agents Digital Enterprise. All rights reserved.
+
+PROPRIETARY LICENSE
+
+This repository and all of its contents, including source code, object code,
+documentation, data, designs, plans, and other materials (the "Materials"), are
+proprietary to Agents Digital Enterprise and its licensors.
+
+No license or other right of any kind is granted to any person or entity,
+expressly or by implication, to use, copy, reproduce, modify, adapt, translate,
+merge, publish, distribute, transmit, display, perform, sublicense, sell, rent,
+lease, lend, create derivative works from, or otherwise exploit the Materials,
+in whole or in part, for any commercial or non-commercial purpose, without the
+prior written permission of Agents Digital Enterprise.
+
+Access to the Materials does not grant any ownership interest or any right to
+use them. Third parties are expressly prohibited from using, copying,
+modifying, distributing, or otherwise exploiting the Materials. Any
+unauthorized use is a violation of this license and may infringe copyright and
+other rights.
+
+Third-party components: any third-party material included in this repository
+remains subject to its own license and is identified in THIRD_PARTY_NOTICES.md
+(where present). This proprietary license does not grant rights to that
+material and does not override those third-party terms.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE MATERIALS OR THE USE OR OTHER DEALINGS IN THE MATERIALS.
+
+For licensing inquiries, contact the copyright holder.
